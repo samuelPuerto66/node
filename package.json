@@ -1,0 +1,21 @@
+{
+  "name": "so",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server3.js"
+  },
+  "keywords": [],
+  "author": "samuel",
+  "license": "ISC",
+  "description": "hola",
+  "repository": {
+    "type": "git",
+    "url": "samuelpuerto066@gmail.com"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {}
+}
